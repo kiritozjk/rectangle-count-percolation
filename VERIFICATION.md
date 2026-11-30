@@ -1,0 +1,5 @@
+# Verification scope
+
+Eight original standard-library Python scripts were successfully replayed for the typeset research draft 0.5 in Python 3.13.5. This repository preserves the exact script bytes. Exact 2×3 matching: all 18 rectangles and 15 pairs, crossing masses 2/6 and 0. Exact 3×3 certificate: 137 feature rows, 512 inequalities, masses 144/170 and 42/170. Finite checks are not simulations of infinite percolation.
+
+Historical Lean 4.19.0 compilation of P01Finite.lean, exact blob 84bb425bad473d6ba8ca4c84c826d3c423f5d5f6, succeeded. Axiom outputs: cert and witnessGap none; pointwise, witnessStats, witnessValidP and witnessValidQ used propext and Quot.sound; empiricalGap used propext, Classical.choice and Quot.sound. No sorryAx reported. The result concerns equal-length valid lists with matching feature sums. The arbitrary-real-weight and unrestricted-path bridges are analytic. No new Lean run, no 3×3 or infinite Lean certification, no external mathematical referee. Original source comment predates the successful compile.
