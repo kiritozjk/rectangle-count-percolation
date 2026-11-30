@@ -7,4 +7,4 @@ The following exact files are independently prepared research draft 0.5 artifact
 | P01_Q1_research_draft_v0.5.pdf | 354503 | 5aae7453c2099e31849d4f04c364f186ce6dbb5dd03d6c3d01c9a6c3c311f32e |
 | P01_Q1_research_draft_v0.5.zip | 483601 | a7fd3b7089c3ff377d4456a7e849cb117f8e98f90e771dfdbb06a0e41f329028 |
 
-This public Markdown note contains the core theorem proofs and supplementary duality. The typeset PDF and ZIP are a separate historical snapshot with pre-disclosure status wording. The PDF retains its historical pre-disclosure wording. No DOI assigned yet.
+This public Markdown note contains the core theorem proofs and supplementary duality. The typeset PDF and ZIP are a separate historical snapshot with pre-disclosure status wording. The PDF and ZIP retain historical pre-disclosure wording; the later scoped license authorization is recorded in [LICENSE.md](LICENSE.md). Neither binary was modified. No DOI assigned yet.
