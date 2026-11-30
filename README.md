@@ -18,7 +18,7 @@ This independent academic-results repository contains the mathematical proof com
 
 The field pair may depend on the prescribed order. Equality means the law of each individual rectangle count, not the joint law of all counts. This construction is not finite-range dependent, and the matching site laws need not be independent.
 
-The original 12-page typeset draft 0.5 (six figures, 21 references) and its complete reproducibility ZIP have been prepared and verified; the exact binary files are pending separate upload. The Markdown proof note is a companion, not a byte-identical conversion of that PDF. See [ARTIFACTS.md](ARTIFACTS.md) for the exact frozen artifact checksums and upload status.
+The original 12-page typeset draft 0.5 (six figures, 21 references) and its complete reproducibility ZIP have been prepared and verified; the exact binary files are now available in the repository root and have been verified against the frozen SHA-256 checksums. [PDF](P01_Q1_research_draft_v0.5.pdf) · [Reproducibility ZIP](P01_Q1_research_draft_v0.5.zip). The Markdown proof note is a companion, not a byte-identical conversion of that PDF. See [ARTIFACTS.md](ARTIFACTS.md) for the exact frozen artifact checksums and upload status.
 
 ## Reproduction
 
