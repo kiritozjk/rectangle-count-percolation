@@ -1,0 +1,26 @@
+{
+  "title": "Identical Multiscale Rectangle-Count Statistics and Opposite Percolation in Stationary Random Fields",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Version 0.5 of the P01 research manuscript, mathematical proof companion and reproducibility software. Individual occupation-count laws on every axis-aligned rectangle, even with matching prescribed finite-order site marginals, do not determine connectivity. The research gives exact finite-grid observation-space dimensions and sharp crossing-probability gaps, asymptotically maximal ambiguity under fixed positive finite energy, and stationary ergodic random fields with opposite infinite percolation. The construction is not finite-range dependent. Not peer reviewed; the public record does not certify global novelty. The frozen PDF retains historical pre-disclosure wording.</p><p>Research direction and oversight: Jingkun Zhang. ChatGPT (OpenAI) contributed to mathematical exploration, proof development, computation, verification, code and writing as an AI research collaborator, not an accountable scholarly author.</p><p>Mixed licensing: CC BY 4.0 applies to original scholarly text and figures; MIT applies to original Python and Lean code, including copies inside the reproducibility archive. See LICENSE.md and LICENSE-MIT.txt for scope. Third-party material is excluded to the extent rights are not held by the licensor. The record-level CC BY license describes the scholarly material; the code has its separate MIT license.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "language": "eng",
+  "version": "0.5",
+  "keywords": [
+    "percolation",
+    "random fields",
+    "identifiability",
+    "finite energy",
+    "spatial statistics",
+    "probability",
+    "mathematical proof",
+    "reproducibility"
+  ]
+}
