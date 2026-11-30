@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "If you use these results, please cite this versioned public research note."
 title: "Identical Multiscale Rectangle-Count Statistics and Opposite Percolation in Stationary Random Fields"
 type: manuscript
-version: "0.5-proof-note"
+version: "0.5"
 date-released: 2026-11-30
+doi: "10.5281/zenodo.24674473"
 authors:
   - given-names: Jingkun
     family-names: Zhang
